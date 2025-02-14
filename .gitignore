@@ -1,0 +1,33 @@
+# Ant and NetBeans build output
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+
+# NetBeans user-specific files
+/nbproject/private/
+/.nb-gradle/
+
+# Java compiled and packaged artifacts
+*.class
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# IDE and editor settings
+.idea/
+*.iml
+.vscode/
+
+# Environment and local credentials
+.env
+.env.*
+!.env.example
+*.local.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
